@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">LifeOS</string>
+    <string name="tagline">Take Control of Your Everyday Life.</string>
+    <string name="sign_in_google">Continue with Google</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_planner">Planner</string>
+    <string name="nav_money">Money</string>
+    <string name="nav_goals">Goals</string>
+    <string name="nav_more">More</string>
+    <string name="reminder_channel_name">LifeOS Smart Reminders</string>
+    <string name="reminder_channel_desc">Scheduled notifications for your tasks, bills, and personal reminders.</string>
+    <string name="offline_sync_pending">Offline changes queued for sync</string>
+    <string name="online_synced">Cloud synced</string>
+    <string name="vault_locked_title">Life Vault is Locked</string>
+    <string name="vault_unlock_action">Unlock with Device Security</string>
+</resources>

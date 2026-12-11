@@ -1,0 +1,6 @@
+{
+  "name": "LifeOS",
+  "description": "AI-powered personal life management platform for tasks, reminders, finances, goals, habits, vault documents, and family collaboration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
